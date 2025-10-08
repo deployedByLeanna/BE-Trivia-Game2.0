@@ -1,7 +1,7 @@
 
 # Bloom Energy Trivia Game 2.0
 
-This is a company Trivia Game created to boost interactivity and showcase design features to increase retention rate and decrease course length time for company-wide showcase. This game was designed using Articulate Storyline and packaged using SCORM 1.2 to track student data for questions and answers from course interactions.
+This is a company Trivia Game created to boost interactivity and showcase design features that are included into the new LMS(Learning Management System) design language and course content package to increase retention rate and decrease course length time for company-wide showcase. This game was designed using Articulate Storyline and packaged using SCORM 1.2 to track student data for questions and answers from course interactions.
 
 ## Acknowledgements
 
